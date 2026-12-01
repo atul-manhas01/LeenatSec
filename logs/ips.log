@@ -1,0 +1,822 @@
+2026-12-01 06:05:45,387 | INFO    | MainThread   | ips.inference | model loaded: 69 features, classes=['BENIGN', 'Botnet', 'BruteForce', 'DDoS', 'DoS', 'PortScan', 'Rare-Attack', 'WebAttack'], alert>=0.9848, block>=0.9848
+2026-12-01 06:05:45,533 | INFO    | MainThread   | ips.prevention | prevention backend: dry_run (IPS_DRY_RUN=True)
+2026-12-01 06:05:45,535 | WARNING | MainThread   | ips.api | IPS_API_KEY is empty: authentication is OFF. Acceptable on 127.0.0.1 only.
+2026-12-01 06:05:45,536 | INFO    | MainThread   | ips.api | API ready | dry-run=True | backend=dry_run
+2026-12-01 06:06:00,378 | INFO    | MainThread   | ips.live | live loop -> http://127.0.0.1:8000/predict every 1.00s, attack ratio 0.25
+2026-12-01 06:06:04,972 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] DoS from 203.0.113.99 (score 1.00)
+Attack type  : DoS
+Source IP    : 203.0.113.99
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:04+00:00
+2026-12-01 06:06:05,026 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:05,049 | INFO    | alert_1      | ips.alerting | alert channel=email status=skipped detail=e-mail not configured (SMTP_USER, SMTP_PASSWORD, ALERT_EMAIL_TO)
+2026-12-01 06:06:06,018 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] DoS from 203.0.113.99 (score 1.00)
+Attack type  : DoS
+Source IP    : 203.0.113.99
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:06+00:00
+2026-12-01 06:06:06,093 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:07,240 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] DoS from 203.0.113.99 (score 1.00)
+Attack type  : DoS
+Source IP    : 203.0.113.99
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:07+00:00
+2026-12-01 06:06:07,350 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:07,949 | WARNING | respond_0    | ips.prevention | BLOCKED 203.0.113.99 (DoS, mode=dry_run, ttl=3600s): DRY-RUN, nothing changed. Would run: netsh advfirewall firewall add rule name=IPS-BLOCK-203.0.113.99-IN dir=in action=block remoteip=203.0.113.99 && netsh advfirewall firewall add rule name=IPS-BLOCK-203.0.113.99-OUT dir=out action=block remoteip=203.0.113.99 | DRY-RUN: would reset 0 open session(s)
+2026-12-01 06:06:08,470 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] DoS from 203.0.113.99 (score 1.00)
+Attack type  : DoS
+Source IP    : 203.0.113.99
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:08+00:00
+2026-12-01 06:06:08,671 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:09,788 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] DoS from 203.0.113.99 (score 1.00)
+Attack type  : DoS
+Source IP    : 203.0.113.99
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:09+00:00
+2026-12-01 06:06:09,896 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:10,855 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] DoS from 203.0.113.99 (score 1.00)
+Attack type  : DoS
+Source IP    : 203.0.113.99
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:10+00:00
+2026-12-01 06:06:10,940 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:12,016 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] DoS from 203.0.113.99 (score 1.00)
+Attack type  : DoS
+Source IP    : 203.0.113.99
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:12+00:00
+2026-12-01 06:06:12,102 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:13,198 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] DoS from 203.0.113.99 (score 1.00)
+Attack type  : DoS
+Source IP    : 203.0.113.99
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:13+00:00
+2026-12-01 06:06:13,306 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:14,414 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] DoS from 203.0.113.99 (score 1.00)
+Attack type  : DoS
+Source IP    : 203.0.113.99
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:14+00:00
+2026-12-01 06:06:14,541 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:15,571 | WARNING | sweeper      | ips.prevention | UNBLOCKED 203.0.113.99 (expiry): DRY-RUN, nothing changed. Would run: netsh advfirewall firewall delete rule name=IPS-BLOCK-203.0.113.99-IN && netsh advfirewall firewall delete rule name=IPS-BLOCK-203.0.113.99-OUT
+2026-12-01 06:06:15,594 | WARNING | sweeper      | ips.prevention | UNBLOCKED 203.0.113.58 (expiry): DRY-RUN, nothing changed. Would run: netsh advfirewall firewall delete rule name=IPS-BLOCK-203.0.113.58-IN && netsh advfirewall firewall delete rule name=IPS-BLOCK-203.0.113.58-OUT
+2026-12-01 06:06:15,619 | WARNING | sweeper      | ips.prevention | UNBLOCKED 203.0.113.11 (expiry): DRY-RUN, nothing changed. Would run: netsh advfirewall firewall delete rule name=IPS-BLOCK-203.0.113.11-IN && netsh advfirewall firewall delete rule name=IPS-BLOCK-203.0.113.11-OUT
+2026-12-01 06:06:15,644 | WARNING | sweeper      | ips.prevention | UNBLOCKED 203.0.113.47 (expiry): DRY-RUN, nothing changed. Would run: netsh advfirewall firewall delete rule name=IPS-BLOCK-203.0.113.47-IN && netsh advfirewall firewall delete rule name=IPS-BLOCK-203.0.113.47-OUT
+2026-12-01 06:06:15,667 | WARNING | sweeper      | ips.prevention | UNBLOCKED 203.0.113.23 (expiry): DRY-RUN, nothing changed. Would run: netsh advfirewall firewall delete rule name=IPS-BLOCK-203.0.113.23-IN && netsh advfirewall firewall delete rule name=IPS-BLOCK-203.0.113.23-OUT
+2026-12-01 06:06:15,667 | INFO    | sweeper      | ips.api | expired blocks lifted: ['203.0.113.99', '203.0.113.58', '203.0.113.11', '203.0.113.47', '203.0.113.23']
+2026-12-01 06:06:29,157 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] WebAttack from 203.0.113.58 (score 1.00)
+Attack type  : WebAttack
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:29+00:00
+2026-12-01 06:06:29,180 | INFO    | alert_1      | ips.alerting | alert channel=email status=skipped detail=e-mail not configured (SMTP_USER, SMTP_PASSWORD, ALERT_EMAIL_TO)
+2026-12-01 06:06:29,201 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:30,211 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] WebAttack from 203.0.113.58 (score 1.00)
+Attack type  : WebAttack
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:30+00:00
+2026-12-01 06:06:30,254 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:31,258 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] WebAttack from 203.0.113.58 (score 1.00)
+Attack type  : WebAttack
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:31+00:00
+2026-12-01 06:06:31,308 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:31,354 | WARNING | respond_1    | ips.prevention | BLOCKED 203.0.113.58 (WebAttack, mode=dry_run, ttl=3600s): DRY-RUN, nothing changed. Would run: netsh advfirewall firewall add rule name=IPS-BLOCK-203.0.113.58-IN dir=in action=block remoteip=203.0.113.58 && netsh advfirewall firewall add rule name=IPS-BLOCK-203.0.113.58-OUT dir=out action=block remoteip=203.0.113.58 | DRY-RUN: would reset 0 open session(s)
+2026-12-01 06:06:33,352 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] WebAttack from 203.0.113.58 (score 1.00)
+Attack type  : WebAttack
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:33+00:00
+2026-12-01 06:06:33,421 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:34,399 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] WebAttack from 203.0.113.58 (score 1.00)
+Attack type  : WebAttack
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:34+00:00
+2026-12-01 06:06:34,462 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:35,446 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] WebAttack from 203.0.113.58 (score 1.00)
+Attack type  : WebAttack
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:35+00:00
+2026-12-01 06:06:35,479 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:36,497 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] WebAttack from 203.0.113.58 (score 1.00)
+Attack type  : WebAttack
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:36+00:00
+2026-12-01 06:06:36,552 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:37,553 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] WebAttack from 203.0.113.58 (score 1.00)
+Attack type  : WebAttack
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:37+00:00
+2026-12-01 06:06:37,603 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:38,648 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] WebAttack from 203.0.113.58 (score 1.00)
+Attack type  : WebAttack
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:38+00:00
+2026-12-01 06:06:38,719 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:40,745 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.47 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.47
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:40+00:00
+2026-12-01 06:06:40,769 | INFO    | alert_0      | ips.alerting | alert channel=email status=skipped detail=e-mail not configured (SMTP_USER, SMTP_PASSWORD, ALERT_EMAIL_TO)
+2026-12-01 06:06:40,791 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:41,801 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.47 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.47
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:41+00:00
+2026-12-01 06:06:41,847 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:42,850 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.47 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.47
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:42+00:00
+2026-12-01 06:06:42,908 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:42,954 | WARNING | respond_0    | ips.prevention | BLOCKED 203.0.113.47 (BruteForce, mode=dry_run, ttl=3600s): DRY-RUN, nothing changed. Would run: netsh advfirewall firewall add rule name=IPS-BLOCK-203.0.113.47-IN dir=in action=block remoteip=203.0.113.47 && netsh advfirewall firewall add rule name=IPS-BLOCK-203.0.113.47-OUT dir=out action=block remoteip=203.0.113.47 | DRY-RUN: would reset 0 open session(s)
+2026-12-01 06:06:43,907 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.47 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.47
+Destination  : 192.0.2.10:22
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:43+00:00
+2026-12-01 06:06:43,992 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:44,971 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.47 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.47
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:44+00:00
+2026-12-01 06:06:45,027 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:06:46,023 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.47 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.47
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:36:46+00:00
+2026-12-01 06:06:46,085 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:07:37,307 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] Rare-Attack from 203.0.113.99 (score 1.00)
+Attack type  : Rare-Attack
+Source IP    : 203.0.113.99
+Destination  : 192.0.2.10:444
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:37:37+00:00
+2026-12-01 06:07:37,332 | INFO    | alert_0      | ips.alerting | alert channel=email status=skipped detail=e-mail not configured (SMTP_USER, SMTP_PASSWORD, ALERT_EMAIL_TO)
+2026-12-01 06:07:37,355 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:07:42,728 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] Rare-Attack from 203.0.113.99 (score 1.00)
+Attack type  : Rare-Attack
+Source IP    : 203.0.113.99
+Destination  : 192.0.2.10:444
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:37:42+00:00
+2026-12-01 06:07:42,796 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:07:43,780 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] Rare-Attack from 203.0.113.99 (score 1.00)
+Attack type  : Rare-Attack
+Source IP    : 203.0.113.99
+Destination  : 192.0.2.10:444
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:37:43+00:00
+2026-12-01 06:07:43,848 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:07:43,917 | WARNING | respond_0    | ips.prevention | BLOCKED 203.0.113.99 (Rare-Attack, mode=dry_run, ttl=3600s): DRY-RUN, nothing changed. Would run: netsh advfirewall firewall add rule name=IPS-BLOCK-203.0.113.99-IN dir=in action=block remoteip=203.0.113.99 && netsh advfirewall firewall add rule name=IPS-BLOCK-203.0.113.99-OUT dir=out action=block remoteip=203.0.113.99 | DRY-RUN: would reset 0 open session(s)
+2026-12-01 06:07:44,829 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] Rare-Attack from 203.0.113.99 (score 1.00)
+Attack type  : Rare-Attack
+Source IP    : 203.0.113.99
+Destination  : 192.0.2.10:444
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:37:44+00:00
+2026-12-01 06:07:44,891 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:07:54,578 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.47 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.47
+Destination  : 192.0.2.10:22
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:37:54+00:00
+2026-12-01 06:07:54,596 | INFO    | alert_0      | ips.alerting | alert channel=email status=skipped detail=e-mail not configured (SMTP_USER, SMTP_PASSWORD, ALERT_EMAIL_TO)
+2026-12-01 06:07:54,619 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:07:55,637 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.47 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.47
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:37:55+00:00
+2026-12-01 06:07:55,682 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:07:56,686 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.47 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.47
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:37:56+00:00
+2026-12-01 06:07:56,739 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:07:57,885 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.47 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.47
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:37:57+00:00
+2026-12-01 06:07:57,967 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:07:59,016 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.47 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.47
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:37:59+00:00
+2026-12-01 06:07:59,080 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:08:00,077 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.47 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.47
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:38:00+00:00
+2026-12-01 06:08:00,128 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:08:07,467 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] DDoS from 203.0.113.23 (score 1.00)
+Attack type  : DDoS
+Source IP    : 203.0.113.23
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:38:07+00:00
+2026-12-01 06:08:07,496 | INFO    | alert_0      | ips.alerting | alert channel=email status=skipped detail=e-mail not configured (SMTP_USER, SMTP_PASSWORD, ALERT_EMAIL_TO)
+2026-12-01 06:08:07,520 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:08:08,853 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] DDoS from 203.0.113.23 (score 1.00)
+Attack type  : DDoS
+Source IP    : 203.0.113.23
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:38:08+00:00
+2026-12-01 06:08:08,937 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:08:09,963 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] DDoS from 203.0.113.23 (score 1.00)
+Attack type  : DDoS
+Source IP    : 203.0.113.23
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:38:09+00:00
+2026-12-01 06:08:10,029 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:08:10,167 | WARNING | respond_0    | ips.prevention | BLOCKED 203.0.113.23 (DDoS, mode=dry_run, ttl=3600s): DRY-RUN, nothing changed. Would run: netsh advfirewall firewall add rule name=IPS-BLOCK-203.0.113.23-IN dir=in action=block remoteip=203.0.113.23 && netsh advfirewall firewall add rule name=IPS-BLOCK-203.0.113.23-OUT dir=out action=block remoteip=203.0.113.23 | DRY-RUN: would reset 0 open session(s)
+2026-12-01 06:08:11,082 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] DDoS from 203.0.113.23 (score 1.00)
+Attack type  : DDoS
+Source IP    : 203.0.113.23
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:38:11+00:00
+2026-12-01 06:08:11,184 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:08:12,154 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] DDoS from 203.0.113.23 (score 1.00)
+Attack type  : DDoS
+Source IP    : 203.0.113.23
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:38:12+00:00
+2026-12-01 06:08:12,204 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:08:26,990 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] DDoS from 203.0.113.11 (score 1.00)
+Attack type  : DDoS
+Source IP    : 203.0.113.11
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:38:26+00:00
+2026-12-01 06:08:27,036 | INFO    | alert_1      | ips.alerting | alert channel=email status=skipped detail=e-mail not configured (SMTP_USER, SMTP_PASSWORD, ALERT_EMAIL_TO)
+2026-12-01 06:08:27,057 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:08:28,034 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] DDoS from 203.0.113.11 (score 1.00)
+Attack type  : DDoS
+Source IP    : 203.0.113.11
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:38:28+00:00
+2026-12-01 06:08:28,077 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:08:29,077 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] DDoS from 203.0.113.11 (score 1.00)
+Attack type  : DDoS
+Source IP    : 203.0.113.11
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:38:29+00:00
+2026-12-01 06:08:29,126 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:08:29,171 | WARNING | respond_1    | ips.prevention | BLOCKED 203.0.113.11 (DDoS, mode=dry_run, ttl=3600s): DRY-RUN, nothing changed. Would run: netsh advfirewall firewall add rule name=IPS-BLOCK-203.0.113.11-IN dir=in action=block remoteip=203.0.113.11 && netsh advfirewall firewall add rule name=IPS-BLOCK-203.0.113.11-OUT dir=out action=block remoteip=203.0.113.11 | DRY-RUN: would reset 0 open session(s)
+2026-12-01 06:08:30,128 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] DDoS from 203.0.113.11 (score 1.00)
+Attack type  : DDoS
+Source IP    : 203.0.113.11
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:38:30+00:00
+2026-12-01 06:08:30,180 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:08:31,170 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] DDoS from 203.0.113.11 (score 1.00)
+Attack type  : DDoS
+Source IP    : 203.0.113.11
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:38:31+00:00
+2026-12-01 06:08:31,213 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:08:32,216 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] DDoS from 203.0.113.11 (score 1.00)
+Attack type  : DDoS
+Source IP    : 203.0.113.11
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:38:32+00:00
+2026-12-01 06:08:32,276 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:08:33,260 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] DDoS from 203.0.113.11 (score 1.00)
+Attack type  : DDoS
+Source IP    : 203.0.113.11
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:38:33+00:00
+2026-12-01 06:08:33,346 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:08:34,304 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] DDoS from 203.0.113.11 (score 1.00)
+Attack type  : DDoS
+Source IP    : 203.0.113.11
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:38:34+00:00
+2026-12-01 06:08:34,337 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:08:35,353 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] DDoS from 203.0.113.11 (score 1.00)
+Attack type  : DDoS
+Source IP    : 203.0.113.11
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:38:35+00:00
+2026-12-01 06:08:35,400 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:08:43,726 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] PortScan from 203.0.113.11 (score 1.00)
+Attack type  : PortScan
+Source IP    : 203.0.113.11
+Destination  : 192.0.2.10:8008
+Threat score : 0.997
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:38:43+00:00
+2026-12-01 06:08:43,741 | INFO    | alert_0      | ips.alerting | alert channel=email status=skipped detail=e-mail not configured (SMTP_USER, SMTP_PASSWORD, ALERT_EMAIL_TO)
+2026-12-01 06:08:43,780 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:08:44,772 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] PortScan from 203.0.113.11 (score 1.00)
+Attack type  : PortScan
+Source IP    : 203.0.113.11
+Destination  : 192.0.2.10:8888
+Threat score : 0.998
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:38:44+00:00
+2026-12-01 06:08:44,828 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:08:45,824 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] PortScan from 203.0.113.11 (score 1.00)
+Attack type  : PortScan
+Source IP    : 203.0.113.11
+Destination  : 192.0.2.10:683
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:38:45+00:00
+2026-12-01 06:08:45,854 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:08:46,883 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] PortScan from 203.0.113.11 (score 1.00)
+Attack type  : PortScan
+Source IP    : 203.0.113.11
+Destination  : 192.0.2.10:2040
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:38:46+00:00
+2026-12-01 06:08:46,937 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:08:47,941 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] PortScan from 203.0.113.11 (score 1.00)
+Attack type  : PortScan
+Source IP    : 203.0.113.11
+Destination  : 192.0.2.10:3
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:38:47+00:00
+2026-12-01 06:08:48,000 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:08:49,058 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] PortScan from 203.0.113.11 (score 1.00)
+Attack type  : PortScan
+Source IP    : 203.0.113.11
+Destination  : 192.0.2.10:2717
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:38:49+00:00
+2026-12-01 06:08:49,107 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:09:02,615 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] DoS from 203.0.113.58 (score 1.00)
+Attack type  : DoS
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:39:02+00:00
+2026-12-01 06:09:02,652 | INFO    | alert_0      | ips.alerting | alert channel=email status=skipped detail=e-mail not configured (SMTP_USER, SMTP_PASSWORD, ALERT_EMAIL_TO)
+2026-12-01 06:09:02,680 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:09:03,662 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] DoS from 203.0.113.58 (score 1.00)
+Attack type  : DoS
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:39:03+00:00
+2026-12-01 06:09:03,706 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:09:04,710 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] DoS from 203.0.113.58 (score 1.00)
+Attack type  : DoS
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:39:04+00:00
+2026-12-01 06:09:04,766 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:09:05,754 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] DoS from 203.0.113.58 (score 1.00)
+Attack type  : DoS
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:39:05+00:00
+2026-12-01 06:09:05,797 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:09:06,803 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] DoS from 203.0.113.58 (score 1.00)
+Attack type  : DoS
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:39:06+00:00
+2026-12-01 06:09:06,847 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:09:07,847 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] DoS from 203.0.113.58 (score 1.00)
+Attack type  : DoS
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:39:07+00:00
+2026-12-01 06:09:07,892 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:09:08,895 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] DoS from 203.0.113.58 (score 1.00)
+Attack type  : DoS
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:39:08+00:00
+2026-12-01 06:09:08,953 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:09:51,293 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.99 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.99
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:39:51+00:00
+2026-12-01 06:09:51,331 | INFO    | alert_1      | ips.alerting | alert channel=email status=skipped detail=e-mail not configured (SMTP_USER, SMTP_PASSWORD, ALERT_EMAIL_TO)
+2026-12-01 06:09:51,352 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:09:52,348 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.99 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.99
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:39:52+00:00
+2026-12-01 06:09:52,388 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:09:53,396 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.99 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.99
+Destination  : 192.0.2.10:22
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:39:53+00:00
+2026-12-01 06:09:53,461 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:09:54,443 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.99 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.99
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:39:54+00:00
+2026-12-01 06:09:54,488 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:09:55,496 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.99 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.99
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:39:55+00:00
+2026-12-01 06:09:55,546 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:09:56,540 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.99 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.99
+Destination  : 192.0.2.10:22
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:39:56+00:00
+2026-12-01 06:09:56,590 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:09:59,827 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] PortScan from 203.0.113.23 (score 1.00)
+Attack type  : PortScan
+Source IP    : 203.0.113.23
+Destination  : 192.0.2.10:5825
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:39:59+00:00
+2026-12-01 06:09:59,848 | INFO    | alert_1      | ips.alerting | alert channel=email status=skipped detail=e-mail not configured (SMTP_USER, SMTP_PASSWORD, ALERT_EMAIL_TO)
+2026-12-01 06:09:59,871 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:10:00,870 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] PortScan from 203.0.113.23 (score 1.00)
+Attack type  : PortScan
+Source IP    : 203.0.113.23
+Destination  : 192.0.2.10:2035
+Threat score : 0.999
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:40:00+00:00
+2026-12-01 06:10:00,927 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:10:01,912 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] PortScan from 203.0.113.23 (score 1.00)
+Attack type  : PortScan
+Source IP    : 203.0.113.23
+Destination  : 192.0.2.10:20221
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:40:01+00:00
+2026-12-01 06:10:01,950 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:10:02,960 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] PortScan from 203.0.113.23 (score 1.00)
+Attack type  : PortScan
+Source IP    : 203.0.113.23
+Destination  : 192.0.2.10:683
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:40:02+00:00
+2026-12-01 06:10:03,021 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:10:04,004 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] PortScan from 203.0.113.23 (score 1.00)
+Attack type  : PortScan
+Source IP    : 203.0.113.23
+Destination  : 192.0.2.10:777
+Threat score : 0.995
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:40:04+00:00
+2026-12-01 06:10:04,040 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:10:05,057 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] PortScan from 203.0.113.23 (score 1.00)
+Attack type  : PortScan
+Source IP    : 203.0.113.23
+Destination  : 192.0.2.10:2492
+Threat score : 0.999
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:40:05+00:00
+2026-12-01 06:10:05,104 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:10:06,110 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] PortScan from 203.0.113.23 (score 1.00)
+Attack type  : PortScan
+Source IP    : 203.0.113.23
+Destination  : 192.0.2.10:1971
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:40:06+00:00
+2026-12-01 06:10:06,155 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:10:07,167 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] PortScan from 203.0.113.23 (score 1.00)
+Attack type  : PortScan
+Source IP    : 203.0.113.23
+Destination  : 192.0.2.10:3077
+Threat score : 0.999
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:40:07+00:00
+2026-12-01 06:10:07,216 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:10:08,218 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] PortScan from 203.0.113.23 (score 1.00)
+Attack type  : PortScan
+Source IP    : 203.0.113.23
+Destination  : 192.0.2.10:800
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:40:08+00:00
+2026-12-01 06:10:08,270 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:10:40,030 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] DDoS from 203.0.113.58 (score 1.00)
+Attack type  : DDoS
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:40:40+00:00
+2026-12-01 06:10:40,046 | INFO    | alert_0      | ips.alerting | alert channel=email status=skipped detail=e-mail not configured (SMTP_USER, SMTP_PASSWORD, ALERT_EMAIL_TO)
+2026-12-01 06:10:40,070 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:10:41,078 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] DDoS from 203.0.113.58 (score 1.00)
+Attack type  : DDoS
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:40:41+00:00
+2026-12-01 06:10:41,123 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:10:42,126 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] DDoS from 203.0.113.58 (score 1.00)
+Attack type  : DDoS
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:40:42+00:00
+2026-12-01 06:10:42,188 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:10:43,177 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] DDoS from 203.0.113.58 (score 1.00)
+Attack type  : DDoS
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:40:43+00:00
+2026-12-01 06:10:43,213 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:10:44,238 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] DDoS from 203.0.113.58 (score 1.00)
+Attack type  : DDoS
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:40:44+00:00
+2026-12-01 06:10:44,298 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:10:45,343 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] DDoS from 203.0.113.58 (score 1.00)
+Attack type  : DDoS
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:40:45+00:00
+2026-12-01 06:10:45,403 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:10:46,436 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] DDoS from 203.0.113.58 (score 1.00)
+Attack type  : DDoS
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:80
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:40:46+00:00
+2026-12-01 06:10:46,550 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:10:57,177 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.58 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:22
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:40:57+00:00
+2026-12-01 06:10:57,193 | INFO    | alert_1      | ips.alerting | alert channel=email status=skipped detail=e-mail not configured (SMTP_USER, SMTP_PASSWORD, ALERT_EMAIL_TO)
+2026-12-01 06:10:57,227 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:10:58,220 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.58 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:40:58+00:00
+2026-12-01 06:10:58,268 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:10:59,269 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.58 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:40:59+00:00
+2026-12-01 06:10:59,301 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:11:00,319 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.58 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:41:00+00:00
+2026-12-01 06:11:00,367 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:11:01,362 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.58 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:41:01+00:00
+2026-12-01 06:11:01,408 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:11:02,406 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.58 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:41:02+00:00
+2026-12-01 06:11:02,451 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:11:03,452 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.58 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:22
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:41:03+00:00
+2026-12-01 06:11:03,499 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:11:04,503 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.58 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:41:04+00:00
+2026-12-01 06:11:04,554 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:11:05,555 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.58 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:41:05+00:00
+2026-12-01 06:11:05,602 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:11:25,466 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.58 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:41:25+00:00
+2026-12-01 06:11:25,523 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:11:26,514 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.58 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:41:26+00:00
+2026-12-01 06:11:26,569 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:11:27,557 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.58 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:41:27+00:00
+2026-12-01 06:11:27,589 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:11:28,602 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.58 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:22
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:41:28+00:00
+2026-12-01 06:11:28,649 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:11:29,649 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.58 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:41:29+00:00
+2026-12-01 06:11:29,696 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:11:30,695 | WARNING | alert_0      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.58 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:22
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:41:30+00:00
+2026-12-01 06:11:30,742 | INFO    | alert_0      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log
+2026-12-01 06:11:31,742 | WARNING | alert_1      | ips.ALERT | [IPS ALERT] BruteForce from 203.0.113.58 (score 1.00)
+Attack type  : BruteForce
+Source IP    : 203.0.113.58
+Destination  : 192.0.2.10:21
+Threat score : 1.000
+Auto response: auto-prevention ON, mode DRY-RUN (no real blocking)
+Time (UTC)   : 2026-12-01T00:41:31+00:00
+2026-12-01 06:11:31,784 | INFO    | alert_1      | ips.alerting | alert channel=console status=sent detail=written to the console and logs/ips.log

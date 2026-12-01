@@ -1,0 +1,88 @@
+{
+  "created_utc": "2026-11-26T13:52:26+00:00",
+  "classes": [
+    "BENIGN",
+    "Botnet",
+    "BruteForce",
+    "DDoS",
+    "DoS",
+    "PortScan",
+    "Rare-Attack",
+    "WebAttack"
+  ],
+  "benign_id": 0,
+  "n_features": 69,
+  "alert_threshold": 0.9847804943050992,
+  "block_threshold": 0.9847804943050992,
+  "target_recall": 0.99,
+  "target_precision": 0.995,
+  "best_iteration": 1043,
+  "best_params": {
+    "learning_rate": 0.03961013511056685,
+    "max_depth": 8,
+    "min_child_weight": 2.627309322207322,
+    "subsample": 0.8289149981319138,
+    "colsample_bytree": 0.5152958868822495,
+    "gamma": 0.0028875934543468105,
+    "reg_lambda": 2.012740760405603,
+    "reg_alpha": 0.3207800188195604
+  },
+  "metrics_random_split": {
+    "macro_recall": 0.9569434574486109,
+    "macro_f1": 0.9542412318526909,
+    "macro_roc_auc_ovr": 0.999982356226069,
+    "binary_roc_auc": 0.9999775274857348,
+    "binary_pr_auc": 0.9998871647492616,
+    "alert": {
+      "threshold": 0.9848,
+      "TP": 63200,
+      "FP": 136,
+      "FN": 659,
+      "TN": 310702,
+      "recall": 0.98968,
+      "precision": 0.99785,
+      "false_positive_rate": 0.000438,
+      "F1": 0.99375,
+      "F2": 0.9913
+    },
+    "block": {
+      "threshold": 0.9848,
+      "TP": 63200,
+      "FP": 136,
+      "FN": 659,
+      "TN": 310702,
+      "recall": 0.98968,
+      "precision": 0.99785,
+      "false_positive_rate": 0.000438,
+      "F1": 0.99375,
+      "F2": 0.9913
+    }
+  },
+  "metrics_unseen_day": {
+    "holdout_day": "Friday",
+    "overall": {
+      "threshold": 0.9973,
+      "TP": 83,
+      "FP": 14,
+      "FN": 220573,
+      "TN": 394750,
+      "recall": 0.00038,
+      "precision": 0.85567,
+      "false_positive_rate": 3.5e-05,
+      "F1": 0.00075,
+      "F2": 0.00047
+    },
+    "per_family_detection_rate": {
+      "BENIGN": 0.0,
+      "Botnet": 0.0,
+      "DDoS": 0.0001,
+      "PortScan": 0.0007
+    }
+  },
+  "versions": {
+    "xgboost": "3.4.1",
+    "sklearn": "1.6.1",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3"
+  }
+}
